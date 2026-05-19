@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Apply custom clean font to standard text elements, preserving icons */
+html, body, [data-testid="stAppViewContainer"], .stApp, p, label, button, input, select, textarea, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+/* Exclude icon elements from font family override to let Material Icons render as symbols */
+span[class*="icon"], i[class*="icon"], [class*="MaterialSymbols"], [class*="MaterialIcons"], svg, [data-testid="collapsedControl"] {
+    font-family: "Material Symbols Outlined", "Material Symbols", "Material Icons", sans-serif !important;
+}
+
+/* Base App Styling - Light, Clean, Professional */
+.stApp {
+    background-color: #f8fafc !important;
+    color: #1e293b !important;
+}
+
+/* Sidebar styling - Crisp slate gray */
+section[data-testid="stSidebar"] {
+    background-color: #ffffff !important;
+    border-right: 1px solid #e2e8f0 !important;
+}
+
+section[data-testid="stSidebar"] .stMarkdown h1, 
+section[data-testid="stSidebar"] .stMarkdown h2,
+section[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #0f172a !important;
+    font-weight: 700 !important;
+    font-size: 1.1rem !important;
+    letter-spacing: -0.02em !important;
+    text-transform: uppercase !important;
+}
+
+/* Sidebar Radio Buttons - Beautiful minimal tab styles */
+div[data-testid="stSidebarUserContent"] .stRadio > label {
+    font-weight: 500 !important;
+    color: #64748b !important;
+}
+
+div[data-testid="stSidebarUserContent"] .stRadio div[role="radiogroup"] {
+    gap: 6px !important;
+}
+
+div[data-testid="stSidebarUserContent"] .stRadio div[role="radiogroup"] label {
+    background-color: transparent !important;
+    border: 1px solid transparent !important;
+    padding: 10px 14px !important;
+    border-radius: 8px !important;
+    color: #475569 !important;
+    transition: all 0.2s ease !important;
+    margin-bottom: 0px !important;
+    cursor: pointer !important;
+    font-weight: 500 !important;
+}
+
+div[data-testid="stSidebarUserContent"] .stRadio div[role="radiogroup"] label:hover {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+}
+
+div[data-testid="stSidebarUserContent"] .stRadio div[role="radiogroup"] label[data-checked="true"] {
+    background-color: #eff6ff !important;
+    border-color: #bfdbfe !important;
+    color: #1d4ed8 !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stSidebarUserContent"] .stRadio div[role="radiogroup"] label[data-checked="true"] span {
+    color: #1d4ed8 !important;
+}
+
+/* Hide Streamlit default branding elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {background-color: transparent !important;}
+
+/* Title styling */
+h1 {
+    font-size: 2.25rem !important;
+    font-weight: 700 !important;
+    color: #0f172a !important;
+    letter-spacing: -0.03em !important;
+    margin-top: 0px !important;
+    margin-bottom: 0.5rem !important;
+}
+
+h2, h3 {
+    color: #1e293b !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.02em !important;
+}
+
+/* Streamlit Forms - Minimal White Cards */
+div[data-testid="stForm"], 
+div.stElementContainer > div[role="region"] {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding: 24px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05) !important;
+    margin-bottom: 20px !important;
+}
+
+/* Metric Container Cards */
+div[data-testid="metric-container"] {
+    background-color: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05) !important;
+    transition: all 0.2s ease !important;
+}
+
+div[data-testid="metric-container"]:hover {
+    border-color: #cbd5e1 !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+}
+
+div[data-testid="metric-container"] label {
+    color: #64748b !important;
+    font-size: 0.85rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="metric-container"] div[data-testid="stMetricValue"] {
+    color: #0f172a !important;
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+}
+
+/* Form Action Buttons - Modern clean blue */
+.stButton>button {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+    border: 1px solid #1d4ed8 !important;
+    border-radius: 8px !important;
+    padding: 10px 20px !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05) !important;
+    transition: all 0.2s ease !important;
+    cursor: pointer !important;
+}
+
+.stButton>button:hover {
+    background-color: #1d4ed8 !important;
+    border-color: #1e40af !important;
+    box-shadow: 0 2px 4px rgba(37, 99, 235, 0.15) !important;
+    color: #ffffff !important;
+}
+
+.stButton>button:active {
+    background-color: #1e40af !important;
+}
+
+/* Inputs styling */
+.stTextInput input, .stNumberInput input, .stDateInput input, .stTimeInput input, div[data-baseweb="select"] {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px !important;
+    color: #0f172a !important;
+    padding: 10px 14px !important;
+    transition: all 0.2s ease !important;
+}
+
+.stTextInput input:focus, .stNumberInput input:focus, div[data-baseweb="select"]:focus-within {
+    border-color: #2563eb !important;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15) !important;
+    background-color: #ffffff !important;
+}
+
+/* Dropdown selections & Selectbox lists */
+div[role="listbox"] {
+    background-color: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    color: #0f172a !important;
+    border-radius: 8px !important;
+}
+
+div[role="option"] {
+    padding: 8px 14px !important;
+    transition: background-color 0.2s ease !important;
+}
+
+div[role="option"]:hover {
+    background-color: #f1f5f9 !important;
+}
+
+/* Tables and DataFrames */
+div[data-testid="stTable"] table, 
+.stDataFrame div[data-testid="stGlideTable"] {
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    border: 1px solid #e2e8f0 !important;
+    background-color: #ffffff !important;
+}
+
+/* Streamlit Dividers */
+hr {
+    border-color: #e2e8f0 !important;
+    margin: 1.5rem 0 !important;
+}
+
+/* Alerts and Notifications */
+div[data-testid="stNotification"], .stAlert {
+    border-radius: 10px !important;
+    border: 1px solid #e2e8f0 !important;
+    background-color: #ffffff !important;
+}
+
+/* Clean Loading Experience: Suppress the floating / moving "Running..." box and top decoration line */
+div[data-testid="stStatusWidget"] {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+}
+
+div[data-testid="stDecoration"] {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0px !important;
+}
